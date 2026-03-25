@@ -1,0 +1,17 @@
+{
+  "name": "banking-app",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "App.js",
+  "scripts": {
+    "dev": "nodemon App.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
